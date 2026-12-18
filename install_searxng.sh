@@ -62,12 +62,8 @@ search:
 
 engines:
   - name: ahmia
-    engine: ahmia
-    categories: [general, onlineshops]
     disabled: true
   - name: torch
-    engine: torch
-    categories: [general]
     disabled: true
 EOF_CFG
 fi
