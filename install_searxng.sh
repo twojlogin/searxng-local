@@ -46,7 +46,7 @@ use_default_settings: true
 
 general:
   instance_name: "Local SearXNG"
-  contact_url: "mailto:admin@localhost"
+  enable_metrics: false
 
 server:
   port: ${PORT}
@@ -54,11 +54,19 @@ server:
   secret_key: "${SECRET_KEY}"
   limiter: false
   image_proxy: true
+  method: "POST"
+  public_instance: false
 
 search:
+  safe_search: 0
+  autocomplete: ""
   formats:
     - html
     - json
+
+outgoing:
+  request_timeout: 2.0
+  max_request_timeout: 8.0
 
 engines:
   - name: ahmia
