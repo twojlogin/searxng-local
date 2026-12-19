@@ -74,6 +74,7 @@ engines:
   - name: torch
     disabled: true
 EOF_CFG
+    chmod 600 "$TARGET_DIR/settings.yml"
 fi
 
 echo "[4/5] Tworzenie start.sh"
