@@ -18,6 +18,12 @@ Proste skrypty do lokalnej instalacji [SearXNG](https://github.com/searxng/searx
 - `secret_key` jest generowany dynamicznie przy tworzeniu `settings.yml` (`secrets.token_hex`) i nie jest nigdzie commitowany.
 - Katalog `searxng/` jest ignorowany przez Git (`.gitignore`), bo zawiera sklonowane repo, venv i lokalny config.
 
+## Opcjonalnie: autostart (tylko jeśli sam chcesz)
+
+Domyślnie **nic nie uruchamia się automatycznie** — żadnego crona, żadnego systemd, żadnych usług w tle. Start/stop robisz ręcznie (`./start.sh` / `./stop.sh`).
+
+Jeśli ktoś świadomie chce autostart (np. pod lokalny MCP), może sobie to dodać sam, np. przez `systemd --user`. To jest opcja opt-in, nie domyślna.
+
 ## Bezpieczeństwo i odpowiedzialność
 
 To repo zawiera **proste skrypty do lokalnego uruchomienia SearXNG na własnej maszynie**. Nie jest to gotowa konfiguracja do wystawiania usługi publicznie.
