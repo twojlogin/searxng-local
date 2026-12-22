@@ -37,6 +37,15 @@ fi
 
 echo "Port:    $PORT"
 if [ "$PORT" != "?" ]; then
-  echo "URL:     http://127.0.0.1:${PORT}"
+  URL="http://127.0.0.1:${PORT}"
+  echo "URL:     $URL"
+  if command -v curl >/dev/null 2>&1; then
+    HTTP_CODE="$(curl -s -o /dev/null -m 5 -w '%{http_code}' "$URL/" 2>/dev/null || true)"
+    if [ -n "$HTTP_CODE" ] && [ "$HTTP_CODE" != "000" ]; then
+      echo "HTTP:    $HTTP_CODE (odpowiada)"
+    else
+      echo "HTTP:    brak odpowiedzi (timeout/błąd)"
+    fi
+  fi
 fi
 echo "Config:  $SETTINGS"

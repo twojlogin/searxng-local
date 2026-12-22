@@ -7,8 +7,9 @@ Proste skrypty do lokalnej instalacji [SearXNG](https://github.com/searxng/searx
 ```bash
 ./install_searxng.sh [TARGET_DIR] [PORT]  # klonuje/instaluje, domyślnie ./searxng :8888
 ./start.sh [TARGET_DIR] [--fg]             # uruchamia w tle (domyślnie) lub na pierwszym planie (--fg)
-./status.sh [TARGET_DIR]                   # pokazuje stan, PID, port, URL
+./status.sh [TARGET_DIR]                   # pokazuje stan, PID, port, URL, odpowiedź HTTP
 ./stop.sh [TARGET_DIR]                     # zatrzymuje instancję
+./update.sh [TARGET_DIR]                   # aktualizuje SearXNG (git pull + deps + reinstall), bez ruszania configu
 ```
 
 ## Uwagi
