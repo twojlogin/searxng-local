@@ -10,6 +10,7 @@ Proste skrypty do lokalnej instalacji [SearXNG](https://github.com/searxng/searx
 ./status.sh [TARGET_DIR]                   # pokazuje stan, PID, port, URL, odpowiedź HTTP
 ./stop.sh [TARGET_DIR]                     # zatrzymuje instancję
 ./update.sh [TARGET_DIR]                   # aktualizuje SearXNG (git pull + deps + reinstall), bez ruszania configu
+./check_engines.py [--url ...] [--query ...]  # sprawdza, które włączone silniki odpowiadają / timeoutują
 ```
 
 ## Uwagi

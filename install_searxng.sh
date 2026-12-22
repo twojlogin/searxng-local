@@ -73,6 +73,16 @@ engines:
     disabled: true
   - name: torch
     disabled: true
+  - name: 500px
+    disabled: true
+  - name: 1x
+    disabled: true
+  - name: shopify stock
+    disabled: true
+  - name: stocksnap
+    disabled: true
+  - name: picjumbo
+    disabled: true
 EOF_CFG
     chmod 600 "$TARGET_DIR/settings.yml"
 fi
